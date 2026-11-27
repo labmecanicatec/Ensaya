@@ -1,0 +1,3 @@
+Symbol	Su	Sb	%elong	%Ar 
+Dimension	MPa	MPa	%	% 
+1             	630,890	518,334	1051900	40,8284 

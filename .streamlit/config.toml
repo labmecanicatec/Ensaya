@@ -1,0 +1,13 @@
+# Identidad visual de la Universidad Distrital (colores tomados de udistrital.edu.co).
+[theme]
+base = "light"
+primaryColor = "#8c1919"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f6f4"
+textColor = "#252525"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,3 @@
+# Dependencias para desarrollo y pruebas (incluye las de ejecución).
+-r requirements.txt
+pytest>=8.2,<10
